@@ -583,9 +583,9 @@
     },
     "idleAnim": "idle_ninja",
     "passive": {
-      "id": "double_jump",
-      "name": "Double Jump",
-      "desc": "Can perform a second jump in mid-air."
+      "id": "triple_jump",
+      "name": "Triple Jump",
+      "desc": "Can jump twice more in mid-air; the others only once."
     },
     "moves": {
       "light": [
