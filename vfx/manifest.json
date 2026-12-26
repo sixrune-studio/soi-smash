@@ -1,0 +1,738 @@
+{
+ "physical_sweep": {
+  "file": "physical_sweep.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 33,
+  "worldW": 3.996,
+  "worldH": 3.996,
+  "pivot": [
+   0.5,
+   0.4074
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top",
+  "tip": 1.665
+ },
+ "physical_spin": {
+  "file": "physical_spin.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 32,
+  "worldW": 4.07,
+  "worldH": 4.07,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top",
+  "tip": 1.665
+ },
+ "physical_rising": {
+  "file": "physical_rising.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side",
+  "tip": 1.54
+ },
+ "physical_falling": {
+  "file": "physical_falling.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side",
+  "tip": 1.54
+ },
+ "fire_sweep": {
+  "file": "fire_sweep.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 33,
+  "worldW": 3.996,
+  "worldH": 3.996,
+  "pivot": [
+   0.5,
+   0.4074
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top",
+  "tip": 1.665
+ },
+ "fire_spin": {
+  "file": "fire_spin.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 32,
+  "worldW": 4.07,
+  "worldH": 4.07,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top",
+  "tip": 1.665
+ },
+ "fire_rising": {
+  "file": "fire_rising.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side",
+  "tip": 1.54
+ },
+ "fire_falling": {
+  "file": "fire_falling.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side",
+  "tip": 1.54
+ },
+ "ice_sweep": {
+  "file": "ice_sweep.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 33,
+  "worldW": 3.996,
+  "worldH": 3.996,
+  "pivot": [
+   0.5,
+   0.4074
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top",
+  "tip": 1.665
+ },
+ "ice_spin": {
+  "file": "ice_spin.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 32,
+  "worldW": 4.07,
+  "worldH": 4.07,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top",
+  "tip": 1.665
+ },
+ "ice_rising": {
+  "file": "ice_rising.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side",
+  "tip": 1.54
+ },
+ "ice_falling": {
+  "file": "ice_falling.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side",
+  "tip": 1.54
+ },
+ "lightning_sweep": {
+  "file": "lightning_sweep.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 33,
+  "worldW": 3.996,
+  "worldH": 3.996,
+  "pivot": [
+   0.5,
+   0.4074
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top",
+  "tip": 1.665
+ },
+ "lightning_spin": {
+  "file": "lightning_spin.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 32,
+  "worldW": 4.07,
+  "worldH": 4.07,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top",
+  "tip": 1.665
+ },
+ "lightning_rising": {
+  "file": "lightning_rising.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side",
+  "tip": 1.54
+ },
+ "lightning_falling": {
+  "file": "lightning_falling.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side",
+  "tip": 1.54
+ },
+ "arcane_sweep": {
+  "file": "arcane_sweep.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 33,
+  "worldW": 3.996,
+  "worldH": 3.996,
+  "pivot": [
+   0.5,
+   0.4074
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top",
+  "tip": 1.665
+ },
+ "arcane_spin": {
+  "file": "arcane_spin.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 32,
+  "worldW": 4.07,
+  "worldH": 4.07,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top",
+  "tip": 1.665
+ },
+ "arcane_rising": {
+  "file": "arcane_rising.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side",
+  "tip": 1.54
+ },
+ "arcane_falling": {
+  "file": "arcane_falling.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side",
+  "tip": 1.54
+ },
+ "impact_physical": {
+  "file": "impact_physical.webp",
+  "cols": 4,
+  "rows": 4,
+  "frames": 16,
+  "fps": 26,
+  "worldW": 1.836,
+  "worldH": 1.836,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 1,
+  "additive": true,
+  "view": "front"
+ },
+ "impact_fire": {
+  "file": "impact_fire.webp",
+  "cols": 4,
+  "rows": 4,
+  "frames": 16,
+  "fps": 26,
+  "worldW": 1.836,
+  "worldH": 1.836,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 1,
+  "additive": true,
+  "view": "front"
+ },
+ "impact_ice": {
+  "file": "impact_ice.webp",
+  "cols": 4,
+  "rows": 4,
+  "frames": 16,
+  "fps": 26,
+  "worldW": 1.836,
+  "worldH": 1.836,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 1,
+  "additive": true,
+  "view": "front"
+ },
+ "impact_lightning": {
+  "file": "impact_lightning.webp",
+  "cols": 4,
+  "rows": 4,
+  "frames": 16,
+  "fps": 26,
+  "worldW": 1.836,
+  "worldH": 1.836,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 1,
+  "additive": true,
+  "view": "front"
+ },
+ "impact_arcane": {
+  "file": "impact_arcane.webp",
+  "cols": 4,
+  "rows": 4,
+  "frames": 16,
+  "fps": 26,
+  "worldW": 1.836,
+  "worldH": 1.836,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 1,
+  "additive": true,
+  "view": "front"
+ },
+ "burst_fire": {
+  "file": "burst_fire.webp",
+  "cols": 8,
+  "rows": 3,
+  "frames": 24,
+  "fps": 24,
+  "worldW": 4.68,
+  "worldH": 4.68,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 1,
+  "additive": true,
+  "view": "front"
+ },
+ "burst_arcane": {
+  "file": "burst_arcane.webp",
+  "cols": 8,
+  "rows": 3,
+  "frames": 24,
+  "fps": 24,
+  "worldW": 4.68,
+  "worldH": 4.68,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 1,
+  "additive": true,
+  "view": "front"
+ },
+ "blood_sweep": {
+  "file": "blood_sweep.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 33,
+  "worldW": 3.996,
+  "worldH": 3.996,
+  "pivot": [
+   0.5,
+   0.4074
+  ],
+  "tip": 1.665,
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top"
+ },
+ "blood_spin": {
+  "file": "blood_spin.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 32,
+  "worldW": 4.07,
+  "worldH": 4.07,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "tip": 1.665,
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top"
+ },
+ "blood_rising": {
+  "file": "blood_rising.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "tip": 1.54,
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side"
+ },
+ "blood_falling": {
+  "file": "blood_falling.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "tip": 1.54,
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side"
+ },
+ "holy_sweep": {
+  "file": "holy_sweep.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 33,
+  "worldW": 3.996,
+  "worldH": 3.996,
+  "pivot": [
+   0.5,
+   0.4074
+  ],
+  "tip": 1.665,
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top"
+ },
+ "holy_spin": {
+  "file": "holy_spin.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 32,
+  "worldW": 4.07,
+  "worldH": 4.07,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "tip": 1.665,
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top"
+ },
+ "holy_rising": {
+  "file": "holy_rising.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "tip": 1.54,
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side"
+ },
+ "holy_falling": {
+  "file": "holy_falling.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "tip": 1.54,
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side"
+ },
+ "sonic_sweep": {
+  "file": "sonic_sweep.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 33,
+  "worldW": 3.996,
+  "worldH": 3.996,
+  "pivot": [
+   0.5,
+   0.4074
+  ],
+  "tip": 1.665,
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top"
+ },
+ "sonic_spin": {
+  "file": "sonic_spin.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 32,
+  "worldW": 4.07,
+  "worldH": 4.07,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "tip": 1.665,
+  "hitFrame": 5,
+  "additive": true,
+  "view": "top"
+ },
+ "sonic_rising": {
+  "file": "sonic_rising.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "tip": 1.54,
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side"
+ },
+ "sonic_falling": {
+  "file": "sonic_falling.webp",
+  "cols": 8,
+  "rows": 4,
+  "frames": 32,
+  "fps": 34,
+  "worldW": 3.85,
+  "worldH": 3.85,
+  "pivot": [
+   0.3636,
+   0.5
+  ],
+  "tip": 1.54,
+  "hitFrame": 5,
+  "additive": true,
+  "view": "side"
+ },
+ "impact_blood": {
+  "file": "impact_blood.webp",
+  "cols": 4,
+  "rows": 4,
+  "frames": 16,
+  "fps": 26,
+  "worldW": 1.836,
+  "worldH": 1.836,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 1,
+  "additive": true,
+  "view": "front"
+ },
+ "impact_holy": {
+  "file": "impact_holy.webp",
+  "cols": 4,
+  "rows": 4,
+  "frames": 16,
+  "fps": 26,
+  "worldW": 1.836,
+  "worldH": 1.836,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 1,
+  "additive": true,
+  "view": "front"
+ },
+ "impact_sonic": {
+  "file": "impact_sonic.webp",
+  "cols": 4,
+  "rows": 4,
+  "frames": 16,
+  "fps": 26,
+  "worldW": 1.836,
+  "worldH": 1.836,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 1,
+  "additive": true,
+  "view": "front"
+ },
+ "burst_blood": {
+  "file": "burst_blood.webp",
+  "cols": 8,
+  "rows": 3,
+  "frames": 24,
+  "fps": 24,
+  "worldW": 4.68,
+  "worldH": 4.68,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 1,
+  "additive": true,
+  "view": "front"
+ },
+ "burst_holy": {
+  "file": "burst_holy.webp",
+  "cols": 8,
+  "rows": 3,
+  "frames": 24,
+  "fps": 24,
+  "worldW": 4.68,
+  "worldH": 4.68,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "hitFrame": 1,
+  "additive": true,
+  "view": "front"
+ }
+}

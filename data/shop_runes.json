@@ -1,0 +1,25 @@
+{
+  "_doc": "enhancement[i] is the attempt from level i to i+1. statBonus (added to the accessory primaryStat) and mpCostReduction are the TOTALS at that level, not increments. successRate is 0..1.",
+  "materials": {
+    "enhancement_core": { "name": "Enhancement Core", "nameTh": "แกนเสริมพลัง", "desc": "Used for upgrade", "price": 800, "currency": "gold", "gemPrice": 40, "amount": 1 }
+  },
+  "enhancement": [
+    { "level": 1, "gold": 500, "cores": 2, "successRate": 1.0, "statBonus": 1, "mpCostReduction": 0.03 },
+    { "level": 2, "gold": 1000, "cores": 4, "successRate": 0.95, "statBonus": 2, "mpCostReduction": 0.06 },
+    { "level": 3, "gold": 1700, "cores": 7, "successRate": 0.9, "statBonus": 3, "mpCostReduction": 0.09 },
+    { "level": 4, "gold": 2500, "cores": 10, "successRate": 0.85, "statBonus": 4, "mpCostReduction": 0.12 },
+    { "level": 5, "gold": 4000, "cores": 15, "successRate": 0.7, "statBonus": 5, "mpCostReduction": 0.15 }
+  ],
+  "runes": {
+    "fire_rune": { "name": "Fire Rune", "nameTh": "รูนไฟ", "kind": "rune", "element": "fire", "price": 1500, "currency": "gold", "dmgMult": 1.05, "color": "#ff6a2b", "desc": "+5% Fire Dmg" },
+    "ice_rune": { "name": "Ice Rune", "nameTh": "รูนน้ำแข็ง", "kind": "rune", "element": "ice", "price": 1500, "currency": "gold", "dmgMult": 1.05, "slow": 0.75, "slowTime": 0.8, "color": "#6fd8ff", "desc": "+5% Ice Dmg, chills on hit" },
+    "lightning_rune": { "name": "Lightning Rune", "nameTh": "รูนสายฟ้า", "kind": "rune", "element": "lightning", "price": 1800, "currency": "gold", "gemPrice": 90, "dmgMult": 1, "critChance": 0.05, "speedMult": 1.05, "color": "#ffe14a", "desc": "+5% Crit / Speed" }
+  },
+  "cards": {
+    "strength_card": { "name": "Strength Card", "nameTh": "การ์ดพลัง", "kind": "card", "stat": "STR", "amount": 1, "price": 1200, "currency": "gold", "gemPrice": 60, "color": "#e0a030", "desc": "+1 STR" },
+    "tech_card": { "name": "Tech Card", "nameTh": "การ์ดเทคนิค", "kind": "card", "stat": "TEC", "amount": 1, "price": 1200, "currency": "gold", "color": "#a56bff", "desc": "+1 TEC" },
+    "speed_card": { "name": "Speed Card", "nameTh": "การ์ดความเร็ว", "kind": "card", "stat": "SPD", "amount": 1, "price": 1200, "currency": "gold", "color": "#4aa8ff", "desc": "+1 SPD" },
+    "jump_card": { "name": "Jump Card", "nameTh": "การ์ดกระโดด", "kind": "card", "stat": "JMP", "amount": 1, "price": 1000, "currency": "gold", "color": "#5ee08a", "desc": "+1 JMP" },
+    "defense_card": { "name": "Defense Card", "nameTh": "การ์ดป้องกัน", "kind": "card", "stat": "DEF", "amount": 1, "price": 1200, "currency": "gold", "color": "#5f8fd0", "desc": "+1 DEF" }
+  }
+}

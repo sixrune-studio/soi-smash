@@ -1,0 +1,1226 @@
+{
+  "_doc": "Keys starting with _ are not styles. Move units: seconds, metres, m/s. lunge = metres travelled between start and end of the active window. guardDmg = multiplier on guard-meter damage (default 1). The strike (end of startup) coincides with 40% of the clip.",
+  "_base": {
+    "moves": {
+      "light1": {
+        "name": "Jab",
+        "type": "melee",
+        "clip": "light1",
+        "startup": 0.09,
+        "active": 0.08,
+        "recovery": 0.15,
+        "dmg": 4,
+        "scale": "STR",
+        "mp": 0,
+        "kb": 1.6,
+        "kbUp": 0,
+        "hitstun": 0.36,
+        "hitbox": {
+          "x": 0,
+          "y": 0.75,
+          "z": 0.75,
+          "r": 0.62
+        },
+        "lunge": 0.4,
+        "guardDmg": 1,
+        "superArmor": 0,
+        "launch": false,
+        "element": "physical",
+        "vfx": {
+          "slash": "sweep",
+          "scale": 0.7,
+          "y": 0.8,
+          "tilt": 0.15
+        },
+        "sfx": "swing"
+      },
+      "light2": {
+        "name": "Cross",
+        "type": "melee",
+        "clip": "light2",
+        "startup": 0.09,
+        "active": 0.08,
+        "recovery": 0.16,
+        "dmg": 4,
+        "scale": "STR",
+        "mp": 0,
+        "kb": 1.8,
+        "kbUp": 0,
+        "hitstun": 0.38,
+        "hitbox": {
+          "x": 0,
+          "y": 0.75,
+          "z": 0.8,
+          "r": 0.62
+        },
+        "lunge": 0.45,
+        "guardDmg": 1,
+        "superArmor": 0,
+        "launch": false,
+        "element": "physical",
+        "vfx": {
+          "slash": "sweep",
+          "scale": 0.75,
+          "y": 0.8,
+          "tilt": -0.35
+        },
+        "sfx": "swing"
+      },
+      "light3": {
+        "name": "Rising Kick",
+        "type": "melee",
+        "clip": "light3",
+        "startup": 0.14,
+        "active": 0.1,
+        "recovery": 0.26,
+        "dmg": 7,
+        "scale": "STR",
+        "mp": 0,
+        "kb": 4.75,
+        "kbUp": 5,
+        "hitstun": 0.5,
+        "hitbox": {
+          "x": 0,
+          "y": 0.8,
+          "z": 0.85,
+          "r": 0.7
+        },
+        "lunge": 0.6,
+        "guardDmg": 1.2,
+        "superArmor": 0,
+        "launch": true,
+        "element": "physical",
+        "vfx": {
+          "slash": "rising",
+          "scale": 0.85,
+          "y": 0.8,
+          "tilt": 0
+        },
+        "sfx": "swing"
+      },
+      "heavy": {
+        "name": "Power Smash",
+        "type": "melee",
+        "clip": "heavy",
+        "startup": 0.2,
+        "active": 0.1,
+        "recovery": 0.22,
+        "dmg": 12,
+        "scale": "STR",
+        "mp": 0,
+        "kb": 5.5,
+        "kbUp": 5,
+        "hitstun": 0.6,
+        "hitbox": {
+          "x": 0,
+          "y": 0.8,
+          "z": 1.05,
+          "r": 0.82
+        },
+        "lunge": 1,
+        "guardDmg": 1.3,
+        "superArmor": 0,
+        "launch": true,
+        "element": "physical",
+        "vfx": {
+          "slash": "sweep",
+          "scale": 1.05,
+          "y": 0.85,
+          "tilt": -0.2
+        },
+        "sfx": "swing_heavy"
+      },
+      "air_light": {
+        "name": "Air Kick",
+        "type": "melee",
+        "clip": "air_light",
+        "startup": 0.09,
+        "active": 0.26,
+        "recovery": 0.16,
+        "dmg": 5,
+        "scale": "STR",
+        "mp": 0,
+        "kb": 3,
+        "kbUp": 1.5,
+        "hitstun": 0.4,
+        "hitbox": {
+          "x": 0,
+          "y": 0.4,
+          "z": 0.65,
+          "r": 0.72
+        },
+        "lunge": 0,
+        "fallSpeed": 4,
+        "guardDmg": 1,
+        "superArmor": 0,
+        "launch": false,
+        "element": "physical",
+        "vfx": {
+          "slash": "sweep",
+          "scale": 0.75,
+          "y": 0.4,
+          "tilt": 0.3
+        },
+        "sfx": "swing"
+      },
+      "air_heavy": {
+        "name": "Axe Drop",
+        "type": "melee",
+        "clip": "air_heavy",
+        "startup": 0.16,
+        "active": 0.22,
+        "recovery": 0.18,
+        "dmg": 13,
+        "scale": "STR",
+        "mp": 0,
+        "kb": 5.5,
+        "kbUp": 4,
+        "hitstun": 0.55,
+        "hitbox": {
+          "x": 0,
+          "y": 0.35,
+          "z": 0.75,
+          "r": 0.95
+        },
+        "lunge": 0,
+        "fallSpeed": 8,
+        "guardDmg": 1.2,
+        "superArmor": 0,
+        "launch": true,
+        "element": "physical",
+        "vfx": {
+          "slash": "falling",
+          "scale": 0.95,
+          "y": 0.45,
+          "tilt": 0
+        },
+        "sfx": "swing_heavy"
+      },
+      "dash_light": {
+        "name": "Slide Kick",
+        "type": "dash",
+        "clip": "light3",
+        "startup": 0.1,
+        "active": 0.16,
+        "recovery": 0.24,
+        "dmg": 6,
+        "scale": "STR",
+        "mp": 0,
+        "kb": 4.75,
+        "kbUp": 4.2,
+        "hitstun": 0.45,
+        "hitbox": {
+          "x": 0,
+          "y": 0.6,
+          "z": 0.75,
+          "r": 0.65
+        },
+        "lunge": 2,
+        "guardDmg": 1,
+        "superArmor": 0,
+        "launch": true,
+        "element": "physical",
+        "vfx": {
+          "slash": "sweep",
+          "scale": 0.8,
+          "y": 0.5,
+          "tilt": 0
+        },
+        "sfx": "swing"
+      },
+      "dash_heavy": {
+        "name": "Flying Knee",
+        "type": "dash",
+        "clip": "heavy",
+        "startup": 0.13,
+        "active": 0.16,
+        "recovery": 0.22,
+        "dmg": 14,
+        "scale": "STR",
+        "mp": 0,
+        "kb": 6,
+        "kbUp": 4.5,
+        "hitstun": 0.6,
+        "hitbox": {
+          "x": 0,
+          "y": 0.75,
+          "z": 0.8,
+          "r": 0.78
+        },
+        "lunge": 2.9,
+        "guardDmg": 1.3,
+        "superArmor": 0,
+        "launch": true,
+        "element": "physical",
+        "vfx": {
+          "slash": "rising",
+          "scale": 0.95,
+          "y": 0.8,
+          "tilt": 0
+        },
+        "sfx": "swing_heavy"
+      },
+      "counter": {
+        "name": "Counter",
+        "type": "melee",
+        "clip": "counter",
+        "startup": 0.07,
+        "active": 0.12,
+        "recovery": 0.26,
+        "dmg": 8,
+        "scale": "STR",
+        "mp": 5,
+        "kb": 7.75,
+        "kbUp": 5.5,
+        "hitstun": 0.7,
+        "hitbox": {
+          "x": 0,
+          "y": 0.75,
+          "z": 0.85,
+          "r": 0.95
+        },
+        "lunge": 0.8,
+        "guardDmg": 2,
+        "superArmor": 9,
+        "launch": true,
+        "element": "lightning",
+        "vfx": {
+          "slash": "spin",
+          "scale": 1,
+          "y": 0.8,
+          "tilt": 0
+        },
+        "sfx": "counter"
+      },
+      "aim_light": {
+        "name": "Amp Shot",
+        "type": "projectile",
+        "clip": "shoot",
+        "startup": 0.18,
+        "active": 0.05,
+        "recovery": 0.22,
+        "dmg": 9,
+        "scale": "TEC",
+        "mp": 6,
+        "kb": 4.75,
+        "kbUp": 1.5,
+        "hitstun": 0.4,
+        "hitbox": {
+          "x": 0,
+          "y": 0.8,
+          "z": 0.6,
+          "r": 0.3
+        },
+        "lunge": 0,
+        "guardDmg": 1,
+        "superArmor": 0,
+        "launch": false,
+        "element": "physical",
+        "projectile": {
+          "kind": "orb",
+          "speed": 12,
+          "range": 6,
+          "radius": 0.3,
+          "homing": 0,
+          "count": 1
+        },
+        "vfx": {
+          "slash": null,
+          "scale": 1,
+          "y": 0.8,
+          "tilt": 0
+        },
+        "sfx": "magic"
+      },
+      "aim_heavy": {
+        "name": "Guard Crusher",
+        "type": "melee",
+        "clip": "punch_big",
+        "startup": 0.26,
+        "active": 0.1,
+        "recovery": 0.34,
+        "dmg": 13,
+        "scale": "STR",
+        "mp": 10,
+        "kb": 6.5,
+        "kbUp": 4.5,
+        "hitstun": 0.6,
+        "hitbox": {
+          "x": 0,
+          "y": 0.8,
+          "z": 0.95,
+          "r": 0.75
+        },
+        "lunge": 1.2,
+        "guardDmg": 2.5,
+        "superArmor": 1,
+        "launch": true,
+        "element": "physical",
+        "vfx": {
+          "slash": "sweep",
+          "scale": 1,
+          "y": 0.8,
+          "tilt": 0
+        },
+        "sfx": "swing_heavy"
+      },
+      "special": {
+        "name": "Knockback Burst",
+        "type": "aoe",
+        "clip": "charge",
+        "startup": 0.22,
+        "active": 0.1,
+        "recovery": 0.28,
+        "dmg": 20,
+        "scale": "STR",
+        "mp": 20,
+        "kb": 9,
+        "kbUp": 6,
+        "hitstun": 0.7,
+        "hitbox": {
+          "x": 0,
+          "y": 0.6,
+          "z": 0,
+          "r": 2.3
+        },
+        "lunge": 0,
+        "guardDmg": 1.5,
+        "superArmor": 9,
+        "launch": true,
+        "element": "physical",
+        "vfx": {
+          "slash": "spin",
+          "scale": 1.6,
+          "y": 0.7,
+          "tilt": 0,
+          "shockwave": true
+        },
+        "sfx": "explode"
+      }
+    }
+  },
+  "fighter": {
+    "id": "fighter",
+    "name": "Fighter",
+    "nameTh": "นักสู้",
+    "icon": "🥊",
+    "desc": "Balanced street brawler.",
+    "price": 0,
+    "defaultSkin": "preset:fighter",
+    "stats": {
+      "STR": 6,
+      "TEC": 4,
+      "SPD": 5,
+      "JMP": 5,
+      "DEF": 5
+    },
+    "idleAnim": "idle_fighter",
+    "passive": {
+      "id": "combo_boost",
+      "name": "Combo Finisher",
+      "desc": "3rd hit of light combo deals +15% damage."
+    },
+    "moves": {
+      "light": [
+        {
+          "name": "Jab",
+          "baseDmg": 4,
+          "timing": {
+            "startup": 0.1,
+            "active": 0.08,
+            "recovery": 0.12
+          },
+          "knockback": {
+            "force": 2.0,
+            "upward": 0.5
+          },
+          "fx": {
+            "clip": "light1",
+            "vfx": {
+              "slash": "sweep",
+              "scale": 0.7,
+              "y": 0.8,
+              "tilt": 0.15
+            },
+            "hitbox": {
+              "z": 0.78,
+              "r": 0.62
+            },
+            "hitstun": 0.37,
+            "lunge": 0.42
+          }
+        },
+        {
+          "name": "Hook",
+          "baseDmg": 4,
+          "timing": {
+            "startup": 0.12,
+            "active": 0.08,
+            "recovery": 0.14
+          },
+          "knockback": {
+            "force": 2.5,
+            "upward": 0.5
+          },
+          "fx": {
+            "clip": "light2",
+            "vfx": {
+              "slash": "sweep",
+              "scale": 0.75,
+              "y": 0.8,
+              "tilt": -0.35
+            },
+            "hitbox": {
+              "z": 0.8,
+              "r": 0.62
+            },
+            "hitstun": 0.38,
+            "lunge": 0.45
+          }
+        },
+        {
+          "name": "Roundhouse Kick",
+          "baseDmg": 8,
+          "timing": {
+            "startup": 0.16,
+            "active": 0.12,
+            "recovery": 0.22
+          },
+          "knockback": {
+            "force": 8.0,
+            "upward": 2.5
+          },
+          "fx": {
+            "clip": "roundhouse",
+            "vfx": {
+              "slash": "sweep",
+              "scale": 0.95,
+              "y": 0.85,
+              "tilt": 0.3
+            },
+            "hitbox": {
+              "z": 0.85,
+              "r": 0.7
+            },
+            "hitstun": 0.48,
+            "lunge": 0.6
+          }
+        }
+      ],
+      "dashLight": {
+        "name": "Running Straight",
+        "baseDmg": 7,
+        "timing": {
+          "startup": 0.14,
+          "active": 0.1,
+          "recovery": 0.18
+        },
+        "knockback": {
+          "force": 6.5,
+          "upward": 1.5
+        },
+        "fx": {
+          "clip": "running_straight",
+          "hitbox": {
+            "y": 0.75,
+            "z": 0.8,
+            "r": 0.65
+          },
+          "vfx": {
+            "slash": "sweep",
+            "scale": 0.85,
+            "y": 0.8,
+            "tilt": 0.05
+          },
+          "hitstun": 0.44,
+          "lunge": 2
+        }
+      },
+      "unarmedHeavy": {
+        "name": "Overhead Smash",
+        "baseDmg": 12,
+        "timing": {
+          "startup": 0.22,
+          "active": 0.14,
+          "recovery": 0.28
+        },
+        "knockback": {
+          "force": 10.0,
+          "upward": 4.0
+        },
+        "fx": {
+          "clip": "overhead_smash",
+          "vfx": {
+            "slash": "falling",
+            "scale": 1.05,
+            "y": 0.85,
+            "tilt": 0
+          },
+          "hitbox": {
+            "z": 1.0,
+            "r": 0.76
+          },
+          "hitstun": 0.58,
+          "lunge": 0.9
+        }
+      }
+    }
+  },
+  "ninja": {
+    "id": "ninja",
+    "name": "Ninja",
+    "nameTh": "นินจา",
+    "icon": "🥷",
+    "desc": "Fast and technical, but fragile.",
+    "price": 6000,
+    "defaultSkin": "preset:ninja",
+    "stats": {
+      "STR": 4,
+      "TEC": 6,
+      "SPD": 7,
+      "JMP": 6,
+      "DEF": 2
+    },
+    "idleAnim": "idle_ninja",
+    "passive": {
+      "id": "double_jump",
+      "name": "Double Jump",
+      "desc": "Can perform a second jump in mid-air."
+    },
+    "moves": {
+      "light": [
+        {
+          "name": "Kunai Slash",
+          "baseDmg": 3,
+          "timing": {
+            "startup": 0.08,
+            "active": 0.06,
+            "recovery": 0.08
+          },
+          "knockback": {
+            "force": 1.5,
+            "upward": 0.2
+          },
+          "fx": {
+            "clip": "kunai_slash",
+            "vfx": {
+              "slash": "sweep",
+              "scale": 0.75,
+              "y": 0.8,
+              "tilt": 0.6
+            },
+            "hitbox": {
+              "z": 1.02,
+              "r": 0.84
+            },
+            "hitstun": 0.52,
+            "lunge": 0.65
+          }
+        },
+        {
+          "name": "Spin Kick",
+          "baseDmg": 3,
+          "timing": {
+            "startup": 0.08,
+            "active": 0.06,
+            "recovery": 0.1
+          },
+          "knockback": {
+            "force": 1.5,
+            "upward": 0.2
+          },
+          "fx": {
+            "clip": "spin_kick",
+            "vfx": {
+              "slash": "spin",
+              "scale": 0.7,
+              "y": 0.7,
+              "tilt": 0.1
+            },
+            "hitbox": {
+              "z": 1.04,
+              "r": 0.86
+            },
+            "hitstun": 0.54,
+            "lunge": 0.7
+          }
+        },
+        {
+          "name": "Backflip Strike",
+          "baseDmg": 6,
+          "timing": {
+            "startup": 0.12,
+            "active": 0.1,
+            "recovery": 0.18
+          },
+          "knockback": {
+            "force": 5.5,
+            "upward": 4.5
+          },
+          "fx": {
+            "clip": "backflip_strike",
+            "vfx": {
+              "slash": "rising",
+              "scale": 0.9,
+              "y": 0.8,
+              "tilt": 0
+            },
+            "hitbox": {
+              "z": 1.15,
+              "r": 1.0
+            },
+            "hitstun": 0.7,
+            "lunge": 1.0
+          }
+        }
+      ],
+      "dashLight": {
+        "name": "Slide Kick",
+        "baseDmg": 6,
+        "timing": {
+          "startup": 0.1,
+          "active": 0.12,
+          "recovery": 0.16
+        },
+        "knockback": {
+          "force": 5.0,
+          "upward": 2.0
+        },
+        "fx": {
+          "clip": "slide_kick",
+          "hitbox": {
+            "y": 0.4,
+            "z": 0.95,
+            "r": 0.78
+          },
+          "vfx": {
+            "slash": "sweep",
+            "scale": 0.85,
+            "y": 0.35,
+            "tilt": 0
+          },
+          "hitstun": 0.54,
+          "lunge": 2.5
+        }
+      },
+      "unarmedHeavy": {
+        "name": "Shadow Kick",
+        "baseDmg": 10,
+        "timing": {
+          "startup": 0.18,
+          "active": 0.1,
+          "recovery": 0.2
+        },
+        "knockback": {
+          "force": 8.5,
+          "upward": 3.0
+        },
+        "fx": {
+          "clip": "shadow_kick",
+          "lunge": 1.9,
+          "vfx": {
+            "slash": "sweep",
+            "scale": 1,
+            "y": 0.85,
+            "tilt": 0.2
+          },
+          "hitbox": {
+            "z": 1.3,
+            "r": 1.1
+          },
+          "hitstun": 0.78
+        }
+      }
+    }
+  },
+  "armor": {
+    "id": "armor",
+    "name": "Armor",
+    "nameTh": "เกราะเหล็ก",
+    "icon": "🛡️",
+    "desc": "Slow, sturdy powerhouse.",
+    "price": 6500,
+    "defaultSkin": "preset:armor",
+    "stats": {
+      "STR": 7,
+      "TEC": 3,
+      "SPD": 3,
+      "JMP": 3,
+      "DEF": 9
+    },
+    "idleAnim": "idle_armor",
+    "passive": {
+      "id": "super_armor",
+      "name": "Heavy Fortitude",
+      "desc": "Ignores stagger on the first hit taken while charging heavy attacks."
+    },
+    "moves": {
+      "light": [
+        {
+          "name": "Iron Backhand",
+          "baseDmg": 5,
+          "timing": {
+            "startup": 0.18,
+            "active": 0.1,
+            "recovery": 0.18
+          },
+          "knockback": {
+            "force": 3.5,
+            "upward": 0.8
+          },
+          "fx": {
+            "clip": "iron_backhand",
+            "vfx": {
+              "slash": "sweep",
+              "scale": 0.85,
+              "y": 0.85,
+              "tilt": -0.2
+            },
+            "hitbox": {
+              "z": 0.62,
+              "r": 0.46
+            },
+            "hitstun": 0.28,
+            "lunge": 0.15
+          }
+        },
+        {
+          "name": "Shield Bash",
+          "baseDmg": 9,
+          "timing": {
+            "startup": 0.22,
+            "active": 0.14,
+            "recovery": 0.26
+          },
+          "knockback": {
+            "force": 9.0,
+            "upward": 3.0
+          },
+          "fx": {
+            "clip": "shield_bash",
+            "guardDmg": 1.6,
+            "vfx": {
+              "slash": "sweep",
+              "scale": 0.95,
+              "y": 0.8,
+              "tilt": 0
+            },
+            "hitbox": {
+              "z": 0.66,
+              "r": 0.5
+            },
+            "hitstun": 0.36,
+            "lunge": 0.2
+          }
+        }
+      ],
+      "dashLight": {
+        "name": "Shoulder Tackle",
+        "baseDmg": 8,
+        "timing": {
+          "startup": 0.18,
+          "active": 0.16,
+          "recovery": 0.22
+        },
+        "knockback": {
+          "force": 8.0,
+          "upward": 2.5
+        },
+        "fx": {
+          "clip": "shoulder_tackle",
+          "hitbox": {
+            "y": 0.75,
+            "z": 0.6,
+            "r": 0.62
+          },
+          "guardDmg": 1.4,
+          "vfx": {
+            "slash": "sweep",
+            "scale": 0.95,
+            "y": 0.75,
+            "tilt": 0
+          },
+          "hitstun": 0.42,
+          "lunge": 1.5
+        }
+      },
+      "unarmedHeavy": {
+        "name": "Ground Pound",
+        "baseDmg": 14,
+        "timing": {
+          "startup": 0.28,
+          "active": 0.16,
+          "recovery": 0.32
+        },
+        "knockback": {
+          "force": 12.0,
+          "upward": 5.0
+        },
+        "fx": {
+          "clip": "ground_pound",
+          "hitbox": {
+            "y": 0.6,
+            "z": 0.74,
+            "r": 0.52
+          },
+          "guardDmg": 1.8,
+          "vfx": {
+            "slash": "falling",
+            "scale": 1.2,
+            "y": 0.8,
+            "tilt": 0,
+            "shockwave": true
+          },
+          "hitstun": 0.5,
+          "lunge": 0.25
+        }
+      }
+    }
+  },
+  "esper": {
+    "id": "esper",
+    "name": "Esper",
+    "nameTh": "เอสเปอร์",
+    "icon": "🔮",
+    "desc": "Mind over muscle: weak fists, endless MP.",
+    "price": 6500,
+    "defaultSkin": "preset:esper",
+    "stats": {
+      "STR": 3,
+      "TEC": 8,
+      "SPD": 4,
+      "JMP": 5,
+      "DEF": 5
+    },
+    "idleAnim": "idle_esper",
+    "passive": {
+      "id": "mana_surge",
+      "name": "Mana Surge",
+      "desc": "MP regenerates 50% faster (+4.5 MP/sec)."
+    },
+    "moves": {
+      "light": [
+        {
+          "name": "Psy Shock",
+          "baseDmg": 3,
+          "timing": {
+            "startup": 0.12,
+            "active": 0.08,
+            "recovery": 0.12
+          },
+          "knockback": {
+            "force": 1.5,
+            "upward": 0.5
+          },
+          "fx": {
+            "scale": "TEC",
+            "element": "arcane",
+            "clip": "psy_shock",
+            "vfx": {
+              "slash": "sweep",
+              "scale": 0.75,
+              "y": 0.85,
+              "tilt": 0
+            },
+            "hitbox": {
+              "z": 1.05,
+              "r": 0.73
+            },
+            "hitstun": 0.43,
+            "lunge": 0.45
+          }
+        },
+        {
+          "name": "Telekinetic Push",
+          "baseDmg": 4,
+          "timing": {
+            "startup": 0.14,
+            "active": 0.08,
+            "recovery": 0.14
+          },
+          "knockback": {
+            "force": 3.0,
+            "upward": 1.0
+          },
+          "fx": {
+            "scale": "TEC",
+            "element": "arcane",
+            "clip": "tele_push",
+            "vfx": {
+              "slash": "sweep",
+              "scale": 0.85,
+              "y": 0.85,
+              "tilt": -0.1
+            },
+            "hitbox": {
+              "z": 1.12,
+              "r": 0.76
+            },
+            "hitstun": 0.45,
+            "lunge": 0.45
+          }
+        },
+        {
+          "name": "Psy Burst",
+          "baseDmg": 7,
+          "timing": {
+            "startup": 0.18,
+            "active": 0.12,
+            "recovery": 0.24
+          },
+          "knockback": {
+            "force": 7.0,
+            "upward": 3.5
+          },
+          "fx": {
+            "scale": "TEC",
+            "element": "arcane",
+            "clip": "psy_burst",
+            "vfx": {
+              "slash": "spin",
+              "scale": 0.9,
+              "y": 0.8,
+              "tilt": 0
+            },
+            "hitbox": {
+              "z": 1.12,
+              "r": 0.88
+            },
+            "hitstun": 0.54,
+            "lunge": 0.5
+          }
+        }
+      ],
+      "dashLight": {
+        "name": "Mental Wave",
+        "baseDmg": 6,
+        "timing": {
+          "startup": 0.14,
+          "active": 0.12,
+          "recovery": 0.2
+        },
+        "knockback": {
+          "force": 5.5,
+          "upward": 2.0
+        },
+        "fx": {
+          "scale": "TEC",
+          "element": "arcane",
+          "clip": "mental_wave",
+          "hitbox": {
+            "y": 0.75,
+            "z": 1.15,
+            "r": 0.85
+          },
+          "vfx": {
+            "slash": "sweep",
+            "scale": 0.95,
+            "y": 0.75,
+            "tilt": 0
+          },
+          "hitstun": 0.52,
+          "lunge": 2.2
+        }
+      },
+      "unarmedHeavy": {
+        "name": "Gravity Blast",
+        "baseDmg": 11,
+        "timing": {
+          "startup": 0.24,
+          "active": 0.16,
+          "recovery": 0.3
+        },
+        "knockback": {
+          "force": 9.5,
+          "upward": 4.5
+        },
+        "fx": {
+          "scale": "TEC",
+          "element": "arcane",
+          "clip": "gravity_blast",
+          "vfx": {
+            "slash": "spin",
+            "scale": 1.2,
+            "y": 0.8,
+            "tilt": 0.1,
+            "shockwave": true
+          },
+          "hitbox": {
+            "z": 1.25,
+            "r": 1.0
+          },
+          "hitstun": 0.64,
+          "lunge": 0.8
+        }
+      }
+    }
+  },
+  "spy": {
+    "id": "spy",
+    "name": "Spy",
+    "nameTh": "สายลับ",
+    "icon": "🕵️",
+    "desc": "Quick hands and a trick for every item.",
+    "price": 6000,
+    "defaultSkin": "preset:spy",
+    "stats": {
+      "STR": 5,
+      "TEC": 6,
+      "SPD": 6,
+      "JMP": 5,
+      "DEF": 3
+    },
+    "idleAnim": "idle_spy",
+    "passive": {
+      "id": "tactician",
+      "name": "Resourceful",
+      "desc": "Deals +25% damage when throwing items. 30% faster item pick-up/use."
+    },
+    "moves": {
+      "light": [
+        {
+          "name": "Knife Jab",
+          "baseDmg": 3,
+          "timing": {
+            "startup": 0.08,
+            "active": 0.06,
+            "recovery": 0.1
+          },
+          "knockback": {
+            "force": 1.5,
+            "upward": 0.2
+          },
+          "fx": {
+            "clip": "knife_jab",
+            "vfx": {
+              "slash": "sweep",
+              "scale": 0.7,
+              "y": 0.8,
+              "tilt": 0.4
+            },
+            "hitbox": {
+              "z": 1.0,
+              "r": 0.82
+            },
+            "hitstun": 0.48,
+            "lunge": 0.55
+          }
+        },
+        {
+          "name": "Sweep Kick",
+          "baseDmg": 4,
+          "timing": {
+            "startup": 0.1,
+            "active": 0.08,
+            "recovery": 0.12
+          },
+          "knockback": {
+            "force": 2.5,
+            "upward": 0.5
+          },
+          "fx": {
+            "clip": "sweep_kick",
+            "hitbox": {
+              "y": 0.4,
+              "z": 1.02,
+              "r": 0.84
+            },
+            "vfx": {
+              "slash": "sweep",
+              "scale": 0.8,
+              "y": 0.3,
+              "tilt": 0
+            },
+            "hitstun": 0.5,
+            "lunge": 0.58
+          }
+        },
+        {
+          "name": "Judo Throw",
+          "baseDmg": 7,
+          "timing": {
+            "startup": 0.14,
+            "active": 0.14,
+            "recovery": 0.22
+          },
+          "knockback": {
+            "force": 7.5,
+            "upward": 3.0
+          },
+          "fx": {
+            "clip": "judo_throw",
+            "vfx": {
+              "slash": "falling",
+              "scale": 0.85,
+              "y": 0.8,
+              "tilt": 0
+            },
+            "hitbox": {
+              "z": 1.1,
+              "r": 0.92
+            },
+            "hitstun": 0.64,
+            "lunge": 0.8
+          }
+        }
+      ],
+      "dashLight": {
+        "name": "Shadow Trip",
+        "baseDmg": 6,
+        "timing": {
+          "startup": 0.12,
+          "active": 0.1,
+          "recovery": 0.16
+        },
+        "knockback": {
+          "force": 5.5,
+          "upward": 1.5
+        },
+        "fx": {
+          "clip": "shadow_trip",
+          "hitbox": {
+            "y": 0.45,
+            "z": 0.78,
+            "r": 0.68
+          },
+          "vfx": {
+            "slash": "sweep",
+            "scale": 0.8,
+            "y": 0.35,
+            "tilt": 0
+          },
+          "hitstun": 0.45,
+          "lunge": 2
+        }
+      },
+      "unarmedHeavy": {
+        "name": "Backstab Strike",
+        "baseDmg": 11,
+        "timing": {
+          "startup": 0.18,
+          "active": 0.12,
+          "recovery": 0.22
+        },
+        "knockback": {
+          "force": 9.0,
+          "upward": 3.5
+        },
+        "fx": {
+          "clip": "backstab",
+          "lunge": 1.7,
+          "vfx": {
+            "slash": "sweep",
+            "scale": 0.95,
+            "y": 0.8,
+            "tilt": 0.45
+          },
+          "hitbox": {
+            "z": 1.26,
+            "r": 1.04
+          },
+          "hitstun": 0.74
+        }
+      }
+    }
+  }
+}

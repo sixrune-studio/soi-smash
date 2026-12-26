@@ -1,0 +1,16 @@
+{
+  "baseball_bat": { "name": "Baseball Bat", "nameTh": "ไม้เบสบอล", "model": "items/baseball_bat", "uses": 4, "weight": 3, "color": "#d9a066", "kind": "melee",
+    "use": { "clip": "heavy", "duration": 0.55, "type": "melee", "dmg": 10, "scale": "STR", "kb": 5.5, "kbUp": 4.5, "hitstun": 0.55, "guardDmg": 1.3, "launch": true, "hitbox": { "x": 0, "y": 0.8, "z": 1, "r": 0.85 }, "element": "physical", "sfx": "swing_heavy" },
+    "dashUse": { "clip": "heavy", "duration": 0.6, "type": "melee", "dmg": 16, "scale": "STR", "kb": 9, "kbUp": 6, "hitstun": 0.7, "guardDmg": 1.6, "launch": true, "lunge": 1.6, "hitbox": { "x": 0, "y": 0.8, "z": 1, "r": 0.9 }, "element": "physical", "sfx": "swing_heavy" },
+    "throw": { "clip": "throw", "duration": 0.45, "dmg": 10, "scale": "TEC", "speed": 14, "range": 9, "radius": 0.4, "kb": 5.5, "kbUp": 4, "hitstun": 0.5, "guardDmg": 1, "launch": true, "element": "physical" } },
+  "time_bomb": { "name": "Time Bomb", "nameTh": "ระเบิดเวลา", "model": "items/time_bomb", "uses": 1, "weight": 2, "color": "#ff5a3c", "kind": "bomb",
+    "fuse": 3, "explodeRadius": 2.5, "selfDamageMult": 0.5,
+    "use": { "clip": "throw", "duration": 0.45, "type": "arcThrow", "dmg": 18, "scale": "TEC", "speed": 6.5, "up": 6, "radius": 0.3, "kb": 7.75, "kbUp": 8, "hitstun": 0.8, "guardDmg": 2, "launch": true, "element": "fire" },
+    "throw": { "clip": "throw", "duration": 0.45, "type": "arcThrow", "dmg": 18, "scale": "TEC", "speed": 9, "up": 6.5, "radius": 0.3, "kb": 7.75, "kbUp": 8, "hitstun": 0.8, "guardDmg": 2, "launch": true, "element": "fire" } },
+  "laser_gun": { "name": "Laser Gun", "nameTh": "ปืนเลเซอร์", "model": "items/laser_gun", "uses": 4, "weight": 2, "color": "#4de3ff", "kind": "gun",
+    "use": { "clip": "shoot", "duration": 0.35, "type": "beam", "dmg": 8, "scale": "TEC", "range": 10, "radius": 0.25, "kb": 4.75, "kbUp": 1.5, "hitstun": 0.4, "guardDmg": 0.9, "launch": false, "element": "lightning", "sfx": "laser" },
+    "throw": { "clip": "throw", "duration": 0.45, "dmg": 6, "scale": "TEC", "speed": 14, "range": 9, "radius": 0.35, "kb": 4.25, "kbUp": 3, "hitstun": 0.45, "guardDmg": 1, "launch": false, "element": "physical" } },
+  "grilled_meat": { "name": "Grilled Meat", "nameTh": "หมูปิ้งยักษ์", "model": "items/grilled_meat", "uses": 1, "weight": 3, "color": "#c46a32", "kind": "food",
+    "use": { "clip": "eat", "duration": 0.6, "type": "consume", "strikeAt": 1, "heal": 25, "mp": 20, "sfx": "eat" },
+    "throw": { "clip": "throw", "duration": 0.45, "dmg": 4, "scale": "TEC", "speed": 13, "range": 8, "radius": 0.35, "kb": 4.75, "kbUp": 2.5, "hitstun": 0.4, "guardDmg": 0.8, "launch": false, "element": "physical" } }
+}
