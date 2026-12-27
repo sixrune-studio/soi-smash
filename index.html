@@ -1,23 +1,62 @@
 <!doctype html>
-<html lang="en">
+<html lang="th">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#101c2b" />
-  <title>SOI SMASH — Bangkok Arena Brawler</title>
-  <link rel="icon" type="image/png" sizes="96x96" href="./icon/tab.png" />
-  <link rel="apple-touch-icon" href="./icon/apple.png" />
-  <meta name="apple-mobile-web-app-title" content="SOI SMASH" />
-  <link rel="manifest" href="./app.webmanifest" />
-  <!-- Android can keep the game as an app that fills the screen and lies sideways. On an iPhone such an app would not know the
-       player: it has a storage of its own. So there the icon goes on opening the page in the browser. -->
-  <script>if (/Android/i.test(navigator.userAgent)) document.querySelector('link[rel=manifest]').href = document.querySelector('link[rel=manifest]').href.replace('app.webmanifest', 'app.android.webmanifest');</script>
-  <style>html,body{background:#0e1826;height:100%;margin:0}</style>
-  <script type="module" crossorigin src="./assets/index-CIfID9Rw.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DDSueFsy.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://soi-smash.pages.dev/">
+<title>SOI SMASH ย้ายบ้านแล้ว</title>
+<style>
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-content: center; justify-items: center; gap: 14px; padding: 16px; box-sizing: border-box; text-align: center; font: 17px/1.6 system-ui, sans-serif; background: #101c2b; color: #e6eef5; }
+img { width: min(300px, 60vw); max-height: 34vh; object-fit: contain; } h1 { margin: 0; font-size: 26px; } p { margin: 0; max-width: 520px; } a { color: #7fd0ff; }
+button { min-height: 52px; padding: 8px 24px; border: 0; border-radius: 12px; font: inherit; font-weight: 700; background: #ffb52e; color: #20160a; cursor: pointer; }
+</style>
 </head>
-<body>
-  <div id="app"></div>
-  <noscript>This game needs JavaScript and WebGL 2.</noscript>
+<body hidden>
+<img src="ui/logo.webp" alt="SOI SMASH">
+<h1 id="head"></h1>
+<p id="say" role="status"></p>
+<button id="move"></button>
+<p><a id="plain" href="https://soi-smash.pages.dev/"></a></p>
+<noscript><style>body { display: grid !important; }</style><a href="https://soi-smash.pages.dev/">SOI SMASH → soi-smash.pages.dev</a></noscript>
+<script type="module">
+// The page of the old address (GitHub Pages, branch gh-pages). Nobody with a save: straight on to the new address.
+// With one: a button that takes the save and the painted skins along, because a browser keeps them per address.
+const NEW = 'https://soi-smash.pages.dev', MOVED = 'soi-smash:moved';
+const OURS = /^(soi-smash[:.]|soi_smash|soismash\.)/, STAYS = /^soi-smash:(login|seat|go|renewed|moved)$/;
+const $ = (id) => document.getElementById(id), go = () => location.replace(`${NEW}/${location.search}${location.hash}`);
+const all = (db, table) => new Promise((ok) => {
+  const r = indexedDB.open(db, 1);
+  r.onupgradeneeded = () => r.result.createObjectStore(table, { keyPath: 'id' });
+  r.onerror = () => ok([]);
+  r.onsuccess = () => { try { const q = r.result.transaction(table).objectStore(table).getAll(); q.onsuccess = () => { r.result.close(); ok(q.result); }; q.onerror = () => ok([]); } catch { ok([]); } };
+});
+let keys = [], moved = false;
+try { keys = Object.keys(localStorage).filter((k) => OURS.test(k) && !STAYS.test(k)); moved = localStorage.getItem(MOVED) === '1'; } catch { /* storage is blocked: nothing to take along */ }
+if (moved || !keys.includes('soi_smash_profile')) go();
+else {
+  let en = !/^th/.test(navigator.language); en = (localStorage.getItem('soi-smash.lang') ?? (en ? 'en' : 'th')) === 'en';
+  const T = (th, eng) => (en ? eng : th);
+  $('head').textContent = T('SOI SMASH ย้ายที่อยู่แล้ว', 'SOI SMASH has moved');
+  $('say').textContent = T('กดปุ่มเดียว เซฟและสกินที่วาดไว้ในเครื่องนี้จะตามไปด้วย', 'One press takes your save and painted skins along.');
+  $('move').textContent = T('ย้ายเซฟแล้วเล่นต่อ', 'Take my save and play');
+  $('plain').textContent = T('ไปที่อยู่ใหม่โดยไม่เอาเซฟไป', 'Go to the new address without my save');
+  document.body.hidden = false; document.body.style.display = 'grid';
+  let there = null;
+  $('move').onclick = () => { there = window.open(`${NEW}/move.html`); if (!there) $('say').textContent = T('เบราว์เซอร์ไม่ยอมเปิดแท็บใหม่ ให้อนุญาตป๊อปอัปแล้วกดอีกครั้ง', 'The browser did not open a new tab. Allow pop-ups and press again.'); };
+  addEventListener('message', async (e) => {
+    if (e.origin !== NEW || !there || e.source !== there) return;
+    if (e.data?.what === 'soi-smash-ready') {
+      const local = Object.fromEntries(keys.map((k) => [k, localStorage.getItem(k)]));
+      const [skins, models] = await Promise.all([all('soi_smash_skins', 'skins'), all('soi_smash_models', 'models')]);
+      there.postMessage({ what: 'soi-smash-save', local, skins, models }, NEW);
+    } else if (e.data?.what === 'soi-smash-done') {
+      localStorage.setItem(MOVED, '1'); // nothing is deleted here
+      $('say').textContent = T('ย้ายเรียบร้อย เล่นต่อได้ในแท็บใหม่ ปิดแท็บนี้ได้เลย', 'Done. Play on in the new tab; this one can be closed.');
+      $('move').hidden = true; $('plain').parentElement.hidden = true;
+    }
+  });
+}
+</script>
 </body>
 </html>
