@@ -1,0 +1,1 @@
+import{j as e}from"./index-L2fjIFGY.js";function t(t,n=`style-icon`){let r=document.createElement(`i`),i=new Image;return r.className=n,r.setAttribute(`aria-hidden`,`true`),i.alt=``,i.draggable=!1,i.onerror=()=>r.replaceChildren(t.icon??``),i.src=e(`ui/styles/${t.id}.webp`),r.append(i),r}export{t};

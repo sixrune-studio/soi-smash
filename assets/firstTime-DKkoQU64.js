@@ -1,0 +1,1 @@
+var e=`soi-smash:lesson`,t=()=>{try{return localStorage.getItem(e)!==null}catch{return!0}},n=()=>{try{localStorage.setItem(e,`1`)}catch{}};export{n,t};
