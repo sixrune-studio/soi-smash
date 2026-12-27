@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ย้ายเซฟ — SOI SMASH</title>
+<style>
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-content: center; justify-items: center; gap: 14px; padding: 16px; box-sizing: border-box; text-align: center; font: 17px/1.6 system-ui, sans-serif; background: #101c2b; color: #e6eef5; }
+img { width: min(300px, 60vw); max-height: 34vh; object-fit: contain; } p { margin: 0; max-width: 520px; }
+div { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+button { min-height: 48px; padding: 8px 20px; border: 0; border-radius: 12px; font: inherit; font-weight: 700; background: #ffb52e; color: #20160a; cursor: pointer; } button.no { background: #2a3e55; color: #e6eef5; }
+</style>
+</head>
+<body>
+<img src="ui/logo.webp" alt="SOI SMASH">
+<p id="say" role="status"></p>
+<div id="ask"></div>
+<script type="module">
+// The game moved here from another address in December 2026. A browser keeps saves per address, so the old page
+// (server/old-address.html) opens this one and hands them over. Only that page is listened to.
+const OLD = 'https://sixrune-studio.github.io';
+const DBS = { skins: ['soi_smash_skins', 'skins'], models: ['soi_smash_models', 'models'] }, OURS = /^(soi-smash[:.]|soi_smash|soismash\.)/;
+const $ = (id) => document.getElementById(id);
+let en = !/^th/.test(navigator.language); try { en = (localStorage.getItem('soi-smash.lang') ?? (en ? 'en' : 'th')) === 'en'; } catch { /* storage is blocked */ }
+const T = (th, eng) => (en ? eng : th), say = (t) => { $('say').textContent = t; }, play = () => location.replace('./');
+const button = (text, cls = '') => { const b = document.createElement('button'); b.textContent = text; b.className = cls; $('ask').append(b); return b; };
+
+const putAll = (db, table, list) => new Promise((ok, no) => {
+  const r = indexedDB.open(db, 1);
+  r.onupgradeneeded = () => r.result.createObjectStore(table, { keyPath: 'id' });
+  r.onerror = () => no(r.error); r.onblocked = () => no(new Error('busy'));
+  r.onsuccess = () => {
+    const tx = r.result.transaction(table, 'readwrite'), end = (f) => () => { r.result.close(); f(tx.error); };
+    for (const x of list) tx.objectStore(table).put(x);
+    tx.oncomplete = end(ok); tx.onerror = tx.onabort = end(no);
+  };
+});
+const read = (text) => { try { return JSON.parse(text); } catch { return null; } };
+const about = (s) => `EXP ${(s?.exp ?? 0).toLocaleString()} · Gold ${(s?.gold ?? 0).toLocaleString()}`;
+/** Which save to keep, if somebody has already played here. */
+async function mayReplace(theirs) {
+  const mine = read(localStorage.getItem('soi_smash_profile'));
+  if (!mine || !mine.exp && !mine.customSkin && !localStorage.getItem('soi-smash:account')) return true;
+  say(T(`เครื่องนี้มีเซฟที่ที่อยู่ใหม่แล้ว (${about(mine)}) จะใช้เซฟไหน`, `This device already has a save at the new address (${about(mine)}). Which one do you want?`));
+  return new Promise((ok) => {
+    button(T(`ใช้เซฟเดิม (${about(theirs)})`, `The old one (${about(theirs)})`)).onclick = () => { $('ask').textContent = ''; ok(true); };
+    button(T('ใช้เซฟที่นี่', 'The one here'), 'no').onclick = () => { $('ask').textContent = ''; ok(false); };
+  });
+}
+
+if (!window.opener) play();
+else {
+  say(T('กำลังรับเซฟจากที่อยู่เดิม…', 'Fetching your save from the old address…'));
+  const slow = setTimeout(() => { say(T('หน้าเดิมไม่ตอบ ลองกดปุ่มย้ายที่หน้าเดิมอีกครั้ง', 'The old page does not answer. Press its button again.')); button(T('เล่นเลย', 'Play')).onclick = play; }, 20_000);
+  let begun = false;
+  addEventListener('message', async (e) => {
+    if (e.origin !== OLD || e.source !== opener || e.data?.what !== 'soi-smash-save' || begun) return;
+    begun = true; clearTimeout(slow); $('ask').textContent = '';
+    try {
+      const local = Object.entries(e.data.local ?? {}).filter(([k, v]) => OURS.test(k) && typeof v === 'string');
+      if (await mayReplace(read(Object.fromEntries(local).soi_smash_profile))) {
+        say(T('กำลังเก็บเซฟ…', 'Saving…'));
+        for (const [k, [db, table]] of Object.entries(DBS)) if (e.data[k]?.length) await putAll(db, table, e.data[k]); // the pictures first: the save points at them
+        for (const [k, v] of local) localStorage.setItem(k, v);
+      }
+      e.source.postMessage({ what: 'soi-smash-done' }, OLD);
+      play();
+    } catch (err) {
+      console.error(err);
+      say(T('เก็บเซฟไม่สำเร็จ เซฟเดิมยังอยู่ครบที่ที่อยู่เดิม', 'The save could not be stored. It is still complete at the old address.'));
+      button(T('เล่นเลย', 'Play')).onclick = play;
+    }
+  });
+  opener.postMessage({ what: 'soi-smash-ready' }, OLD);
+}
+</script>
+</body>
+</html>

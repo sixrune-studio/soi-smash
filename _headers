@@ -1,0 +1,10 @@
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/audio/*
+  Cache-Control: public, max-age=600
+/models/*
+  Cache-Control: public, max-age=600
+/ui/*
+  Cache-Control: public, max-age=600
+/vfx/*
+  Cache-Control: public, max-age=600
