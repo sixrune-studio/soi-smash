@@ -1,0 +1,1 @@
+var e=[`น้องพลอย`,`Somchai99`,`เฮียตี๋ เยาวราช`,`TukTukKing`,`BrawlerX`,`Mage_T`,`ArmorKing`,`ต้น บรรทัดทอง`,`SomTumQueen`,`เสือดำ`,`KhaoManGai`,`บอยท่าช้าง`,`MooPing_TH`,`NinjaBKK`,`หมูเด้ง`];export{e as t};
