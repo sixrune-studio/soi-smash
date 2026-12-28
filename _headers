@@ -3,6 +3,7 @@
 /audio/*
   Cache-Control: public, max-age=600
 /models/*
+  Content-Type: application/x-protobuf
   Cache-Control: public, max-age=600
 /ui/*
   Cache-Control: public, max-age=600
