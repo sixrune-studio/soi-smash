@@ -9,11 +9,11 @@
   <link rel="apple-touch-icon" href="./icon/apple.png" />
   <meta name="apple-mobile-web-app-title" content="SOI SMASH" />
   <link rel="manifest" href="./app.webmanifest" />
-  <!-- Android can keep the game as an app that fills the screen and lies sideways. On an iPhone such an app would not know the
-       player: it has a storage of its own. So there the icon goes on opening the page in the browser. -->
-  <script>if (/Android/i.test(navigator.userAgent)) document.querySelector('link[rel=manifest]').href = document.querySelector('link[rel=manifest]').href.replace('app.webmanifest', 'app.android.webmanifest');</script>
+  <!-- Phones and tablets can keep the game as an app that fills the screen (an iPad calls itself a Mac). On an iPhone the app
+       has a storage of its own: signing in brings the save along, and the window of the button says so. -->
+  <script>if (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) document.querySelector('link[rel=manifest]').href = document.querySelector('link[rel=manifest]').href.replace('app.webmanifest', 'app.android.webmanifest');</script>
   <style>html,body{background:#0e1826;height:100%;margin:0}</style>
-  <script type="module" crossorigin src="./assets/index-DVNVzjmD.js"></script>
+  <script type="module" crossorigin src="./assets/index-B8wtqywW.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-DDSueFsy.css">
 </head>
 <body>
